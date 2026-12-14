@@ -50,7 +50,7 @@
   "dependencies": {
     "@11ty/gray-matter": "^3.0.0",
     "@docubook/themes-colors": "workspace:^",
-    "@takumi-rs/core": "~2.19.0"
+    "@takumi-rs/core": "~2.23.0"
   },
   "peerDependencies": {
     "@docubook/flame": "workspace:^"
